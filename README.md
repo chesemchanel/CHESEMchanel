@@ -1,13 +1,46 @@
-## Hi there am chesemchanel
-## About Me 
-- I,m currenlty learning web developement
-- I,m inrested in gaming ,coding  and Ai
-- Am looking to collaborate on beginner_friendlyopem source projects
- ##Skills I,m Bulding 
-- Git and Github
--python ,HTML/CSS
--## Current projects 
--no projects
-##How to Reach Me
--Email :chesemchanel@gmail.com
--linkedIn :
+# 👋 Hi, I'm Chesemchanel
+
+🎓 Programming Student | 💻 Future Software Developer | 🎮 Gamer  
+
+---
+
+## 👨‍💻 About Me
+
+- 🌱 I’m currently studying programming
+- 💡 I love building things with code
+- 🎯 Working toward becoming a professional developer
+- 🎮 Gaming is one of my favorite hobbies
+- 🚀 Always improving my skills
+
+---
+
+## 🛠 Tech I Love
+
+- 🌐 HTML
+- ⚡ JavaScript
+- 🐍 Python
+- 🔧 Git & GitHub
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chesemchanel&show_icons=true)
+
+---
+
+## 🎯 Current Focus
+
+- Improving my JavaScript skills
+- Building small projects
+- Learning more about backend development
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/chesemchanel
+
+---
+
+⭐ Thanks for visiting my profile! Let’s build something amazing 🚀
